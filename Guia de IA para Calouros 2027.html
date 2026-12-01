@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Guia de IA para Calouros 2027</title>
+<style>
+:root{--bg:#f6f7fb;--card:#fff;--tx:#1b1e2e;--mut:#5b6078;--ac:#5b5bf0;--ac2:#14b8a6;--bd:#e3e5f0;--ok:#16a34a;--no:#dc2626;--tip:#fff7e0;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#12141f;--card:#1c1f2f;--tx:#eceefa;--mut:#a3a8c3;--ac:#8b8bff;--ac2:#2dd4bf;--bd:#2c3048;--ok:#4ade80;--no:#f87171;--tip:#2a2615}}
+:root[data-theme="dark"]{--bg:#12141f;--card:#1c1f2f;--tx:#eceefa;--mut:#a3a8c3;--ac:#8b8bff;--ac2:#2dd4bf;--bd:#2c3048;--ok:#4ade80;--no:#f87171;--tip:#2a2615}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.65 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--card);border-bottom:1px solid var(--bd);display:flex;gap:4px;padding:10px 12px;overflow-x:auto}
+nav a{color:var(--mut);text-decoration:none;padding:6px 14px;border-radius:99px;white-space:nowrap;font-size:14px;font-weight:600}
+nav a:hover{background:var(--bg);color:var(--ac)}
+header{padding:56px 20px 40px;text-align:center;background:linear-gradient(135deg,var(--ac),var(--ac2));color:#fff}
+header h1{margin:0 0 10px;font-size:clamp(28px,6vw,46px);line-height:1.15}
+header p{max-width:560px;margin:0 auto 22px;opacity:.95}
+.btn{display:inline-block;background:#fff;color:#3a3ad0;border:0;padding:12px 24px;border-radius:12px;font-weight:700;font-size:15px;cursor:pointer;text-decoration:none}
+main{max-width:860px;margin:0 auto;padding:0 16px 60px}
+section{margin-top:44px}
+h2{font-size:28px;margin:0 0 6px}h2 small{display:block;font-size:13px;color:var(--ac);letter-spacing:.08em;text-transform:uppercase}
+h3{margin:26px 0 8px;font-size:19px}
+.lead{color:var(--mut);margin-top:0}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:20px;margin:14px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.grid .card{margin:0}
+.tag{display:inline-block;font-size:12px;font-weight:700;padding:3px 10px;border-radius:99px;background:var(--ac);color:#fff;margin-bottom:8px}
+.tag.b{background:var(--ac2);color:#06302b}
+ul{padding-left:20px;margin:8px 0}li{margin:4px 0}
+.tip{background:var(--tip);border-left:4px solid #f5b400;border-radius:10px;padding:12px 16px;margin:16px 0;font-size:15px}
+.tip b{display:block}
+.tw{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:15px;min-width:520px}
+th,td{padding:10px 12px;border-bottom:1px solid var(--bd);text-align:left;vertical-align:top}th{color:var(--ac)}
+.steps{counter-reset:s;list-style:none;padding:0}.steps li{counter-increment:s;position:relative;padding-left:44px;margin:12px 0}
+.steps li:before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--ac);color:#fff;display:grid;place-items:center;font-weight:700}
+.opt{display:block;width:100%;text-align:left;background:var(--bg);color:var(--tx);border:2px solid var(--bd);border-radius:12px;padding:12px 14px;margin:8px 0;font:inherit;cursor:pointer}
+.opt:hover:not(:disabled){border-color:var(--ac)}
+.opt.ok{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 15%,transparent)}
+.opt.no{border-color:var(--no);background:color-mix(in srgb,var(--no) 15%,transparent)}
+.bar{height:8px;background:var(--bd);border-radius:9px;overflow:hidden;margin-bottom:14px}.bar i{display:block;height:100%;width:0;background:var(--ac);transition:width .3s}
+.btn2{background:var(--ac);color:#fff;border:0;padding:11px 22px;border-radius:12px;font-weight:700;font-size:15px;cursor:pointer;margin-top:8px}
+#fb{margin-top:10px;font-size:15px}
+.dec{font-style:italic;background:var(--bg);border:1px dashed var(--ac);border-radius:12px;padding:14px}
+footer{text-align:center;color:var(--mut);font-size:13px;padding:20px}
+</style>
+</head>
+<body>
+<nav>
+<a href="#inicio">Início</a><a href="#tema1">Tema 1 · IA tradicional × generativa</a><a href="#tema2">Tema 2 · Fundamentos</a><a href="#quiz">Quiz</a><a href="#declaracao">Declaração de IA</a>
+</nav>
+<header id="inicio">
+<h1>Guia de IA para os calouros de 2027</h1>
+<p>Em poucos minutos você vai entender o que é IA, como a IA generativa cria conteúdo e como usar tudo isso com responsabilidade. No final, teste o que aprendeu no quiz!</p>
+<a class="btn" href="#tema1">Começar</a>
+</header>
+<main>
+
+<section id="tema1">
+<h2><small>Tema 1</small>IA tradicional × IA generativa</h2>
+<p class="lead">As duas são inteligência artificial, mas fazem trabalhos bem diferentes.</p>
+<div class="grid">
+<div class="card"><span class="tag">IA tradicional</span>
+<p>Também chamada de IA preditiva ou analítica. Aprende padrões em dados para <b>classificar, prever ou recomendar</b> algo. Ela analisa o que já existe e responde com uma categoria, um número ou uma decisão.</p>
+<b>Características</b><ul><li>Tem uma tarefa específica e bem definida</li><li>Usa dados estruturados e rotulados</li><li>Resultado previsível e fácil de medir</li><li>Em geral, não produz conteúdo novo</li></ul></div>
+<div class="card"><span class="tag b">IA generativa</span>
+<p>Aprende como o conteúdo é construído e usa isso para <b>criar algo novo</b>: textos, imagens, áudio, vídeo e código, a partir de um pedido (prompt) em linguagem natural.</p>
+<b>Características</b><ul><li>Muito flexível, serve para várias tarefas</li><li>Treinada com enormes volumes de dados</li><li>Cada resposta pode sair diferente</li><li>Pode errar com muita confiança</li></ul></div>
+</div>
+<h3>Exemplos de aplicações</h3>
+<div class="grid">
+<div class="card"><b>IA tradicional</b><ul><li>Filtro de spam do e-mail</li><li>Recomendação de séries e músicas</li><li>Detecção de fraude em cartão</li><li>Rotas e trânsito no GPS</li><li>Desbloqueio facial do celular</li><li>Previsão de demanda e de notas de crédito</li></ul></div>
+<div class="card"><b>IA generativa</b><ul><li>ChatGPT, Gemini, Claude e Copilot escrevendo e explicando</li><li>Midjourney e Adobe Firefly criando imagens</li><li>GitHub Copilot sugerindo código</li><li>Geradores de música, voz e vídeo</li><li>Resumos de textos e reuniões</li></ul></div>
+</div>
+<h3>Comparação</h3>
+<div class="card tw"><table>
+<tr><th>Critério</th><th>IA tradicional</th><th>IA generativa</th></tr>
+<tr><td>Objetivo</td><td>Analisar, classificar, prever</td><td>Criar conteúdo novo</td></tr>
+<tr><td>Saída</td><td>Rótulo, número, recomendação</td><td>Texto, imagem, código, áudio, vídeo</td></tr>
+<tr><td>Escopo</td><td>Uma tarefa específica</td><td>Muitas tarefas num só modelo</td></tr>
+<tr><td>Dados</td><td>Menos dados, bem organizados</td><td>Volumes gigantescos, muitas vezes não rotulados</td></tr>
+<tr><td>Interação</td><td>Quase invisível, roda "por trás"</td><td>Conversa direta com a pessoa</td></tr>
+<tr><td>Risco típico</td><td>Viés nos dados de treino</td><td>Alucinações, viés, direitos autorais</td></tr>
+</table></div>
+<div class="tip"><b>💡 Curiosidades</b>
+O termo "inteligência artificial" nasceu em 1956, numa conferência na universidade de Dartmouth (EUA). Em 1997, o computador Deep Blue venceu o campeão mundial de xadrez Garry Kasparov: era IA tradicional, focada numa única tarefa. A febre da IA generativa começou com o lançamento do ChatGPT, em novembro de 2022. Segundo o Stanford AI Index 2026, ela chegou a cerca de 53% de adoção da população em três anos, mais rápido que o computador pessoal ou a internet.</div>
+</section>
+
+<section id="tema2">
+<h2><small>Tema 2</small>Fundamentos da IA generativa</h2>
+<h3>O conceito</h3>
+<p>IA generativa é o ramo da IA que produz conteúdo original a partir de comandos dados por pessoas. Ela é treinada com milhões de exemplos e aprende os padrões de como textos, imagens ou códigos são formados.</p>
+<h3>Como ela cria cada tipo de conteúdo</h3>
+<div class="grid">
+<div class="card"><b>📝 Textos</b><p>Modelos de linguagem (LLMs) dividem o texto em pedaços chamados <i>tokens</i> e preveem qual vem a seguir, repetidamente, até formar a resposta.</p></div>
+<div class="card"><b>🎨 Imagens</b><p>Muitos geradores usam modelos de <i>difusão</i>: partem de um "ruído" parecido com chuvisco de TV e o refinam passo a passo até formar a imagem descrita.</p></div>
+<div class="card"><b>💻 Códigos</b><p>São treinados com enorme quantidade de código aberto e documentação. Sugerem trechos, explicam erros e traduzem entre linguagens.</p></div>
+<div class="card"><b>🎵 Áudio e vídeo</b><p>Combinam técnicas parecidas para criar músicas, vozes sintéticas e cenas em vídeo a partir de uma descrição em texto.</p></div>
+</div>
+<h3>Ferramentas disponíveis atualmente</h3>
+<div class="card"><ul>
+<li><b>ChatGPT</b> (OpenAI), <b>Gemini</b> (Google, integrado ao Google Workspace), <b>Claude</b> (Anthropic, forte em textos longos e código), <b>Microsoft Copilot</b> (integrado ao Windows e ao Office) e <b>Perplexity</b> (busca com IA) para conversar e escrever.</li>
+<li><b>Midjourney</b>, <b>Adobe Firefly</b> e <b>DALL-E</b> para imagens.</li>
+<li><b>GitHub Copilot</b> e <b>Cursor</b> para programação.</li>
+<li><b>Gamma</b> para apresentações.</li>
+</ul><p class="lead">O mercado muda rápido: confira sempre quais versões e planos gratuitos existem no momento.</p></div>
+<div class="grid">
+<div class="card"><b>✅ Benefícios</b><ul><li>Ganha tempo em rascunhos e resumos</li><li>Explica assuntos de vários jeitos, como um tutor</li><li>Ajuda a organizar ideias e estudar</li><li>Acelera tarefas repetitivas</li><li>Torna criação de imagens e protótipos acessível</li></ul></div>
+<div class="card"><b>⚠️ Limitações e riscos</b><ul><li><b>Alucinações:</b> inventa fatos, números e fontes com tom de certeza</li><li><b>Viés:</b> reproduz preconceitos dos dados de treino</li><li><b>Dados desatualizados</b> se não pesquisar na web</li><li><b>Privacidade:</b> o que você digita pode ser armazenado</li><li><b>Direitos autorais</b> e plágio</li><li>Risco de depender demais e aprender menos</li></ul></div>
+</div>
+<h3>Uso ético e responsável</h3>
+<ol class="steps">
+<li><b>Confira tudo.</b> Compare com fontes confiáveis (sites oficiais, livros, artigos) antes de usar uma informação.</li>
+<li><b>Seja transparente.</b> Declare quando usou IA, qual ferramenta e o que você conferiu.</li>
+<li><b>Proteja dados.</b> Não envie senhas, documentos nem informações pessoais suas ou de colegas.</li>
+<li><b>Não terceirize o pensamento.</b> Use a IA para aprender e revisar, e escreva com suas próprias palavras.</li>
+<li><b>Respeite a autoria.</b> Não copie obras alheias nem gere conteúdo que engane ou prejudique pessoas.</li>
+</ol>
+<div class="tip"><b>💡 Curiosidade</b>
+Em julho de 2026, a revista Consultor Jurídico perguntou a cinco ferramentas (Copilot, ChatGPT, Gemini, Claude e Perplexity) se o termo "inteligência artificial" é adequado. O Copilot respondeu que elas imitam a linguagem humana, mas não pensam nem compreendem como nós. Ou seja: são ótimas em padrões, mas não substituem o seu julgamento.</div>
+</section>
+
+<section id="quiz">
+<h2><small>Hora de testar</small>Quiz</h2>
+<p class="lead">10 perguntas sobre os dois temas.</p>
+<div class="card" id="qbox"></div>
+</section>
+
+<section id="declaracao">
+<h2><small>Transparência</small>Declaração de uso de IA</h2>
+<div class="card"><p class="dec">Neste trabalho usei <b>[nome da ferramenta | versão]</b> para <b>[o que ela fez: ex. pesquisar, organizar o conteúdo e programar o site]</b>, e <b>[o que eu conferi]</b>, <b>[em que parte do trabalho]</b>, <b>[como conferi]</b> no período de <b>[data do acesso]</b>.</p>
+<p class="lead">Modelo exigido pela atividade: preencha os trechos entre colchetes com as suas informações antes de entregar.</p></div>
+</section>
+</main>
+<footer>Guia de IA para os calouros de 2027 · Projeto de Tecnologia da Informação</footer>
+
+<script>
+var Q=[
+["Qual tarefa é típica de uma IA tradicional?","Escrever um poema novo","Detectar fraude em transações de cartão","Criar uma imagem a partir de um texto","Gerar código de um site",1,"IA tradicional analisa dados para classificar ou prever, como identificar uma fraude."],
+["O que a IA generativa faz de diferente?","Cria conteúdo novo a partir de um pedido","Apenas organiza planilhas","Só funciona sem internet","Só reconhece rostos",0,"Ela produz textos, imagens, áudio, vídeo e código originais."],
+["Qual destes é exemplo de IA tradicional?","Recomendação de séries na plataforma de streaming","ChatGPT escrevendo um e-mail","Midjourney criando um quadro","GitHub Copilot escrevendo função",0,"Recomendar é prever o que você vai gostar, sem criar conteúdo novo."],
+["Em que ano o ChatGPT foi lançado e popularizou a IA generativa?","1956","1997","2022","2027",2,"Foi em novembro de 2022."],
+["Como um modelo de linguagem (LLM) produz texto?","Copiando um site inteiro","Prevendo o próximo token, repetidamente","Perguntando a um humano","Buscando respostas prontas num dicionário",1,"Ele prevê qual pedaço de texto (token) vem a seguir, várias vezes."],
+["Muitos geradores de imagens usam qual técnica?","Modelos de difusão, que refinam um ruído","Fotocópia digital","Busca no Google Imagens","Compactação ZIP",0,"Eles partem de ruído e o refinam até formar a imagem pedida."],
+["O que são alucinações da IA?","Quando o computador desliga","Respostas inventadas, ditas com confiança","Imagens em preto e branco","Erros de internet",1,"A IA pode inventar fatos e fontes que parecem verdadeiros."],
+["Qual é a melhor atitude ao receber uma resposta da IA?","Confiar sem checar","Conferir em fontes confiáveis","Enviar a todos os colegas","Apagar e nunca mais usar",1,"Validar informações é parte do uso responsável."],
+["O que NÃO se deve enviar a uma ferramenta de IA?","Uma dúvida de matemática","Senhas e dados pessoais","Um pedido de resumo","Uma pergunta sobre história",1,"O que você digita pode ser armazenado: proteja sua privacidade."],
+["Neste trabalho, o uso de IA é permitido, mas você continua responsável por quê?","Pela marca da ferramenta","Pela precisão e originalidade do envio","Pelo preço do plano","Pela velocidade da internet",1,"A responsabilidade pelo conteúdo entregue é sempre sua."]
+];
+var i=0,pt=0,box=document.getElementById("qbox");
+function show(){
+if(i>=Q.length){var m=pt>=8?"Excelente! Você está pronto para 2027. 🚀":pt>=5?"Muito bem! Revise os temas e tente de novo.":"Vale reler os temas e tentar outra vez. 💪";
+box.innerHTML="<h3>Resultado: "+pt+" de "+Q.length+"</h3><p>"+m+"</p><button class='btn2' onclick='i=0;pt=0;show()'>Refazer quiz</button>";return}
+var q=Q[i],h="<div class='bar'><i style='width:"+(i/Q.length*100)+"%'></i></div><small>Pergunta "+(i+1)+" de "+Q.length+"</small><h3 style='margin-top:6px'>"+q[0]+"</h3>";
+for(var k=1;k<=4;k++)h+="<button class='opt' data-k='"+(k-1)+"'>"+q[k]+"</button>";
+h+="<div id='fb'></div>";box.innerHTML=h;
+box.querySelectorAll(".opt").forEach(function(b){b.onclick=function(){pick(+b.dataset.k)}})}
+function pick(k){
+var q=Q[i],bs=box.querySelectorAll(".opt");
+bs.forEach(function(b,n){b.disabled=true;if(n==q[5])b.classList.add("ok");else if(n==k)b.classList.add("no")});
+if(k==q[5])pt++;
+document.getElementById("fb").innerHTML=(k==q[5]?"✅ Correto! ":"❌ Não foi dessa vez. ")+q[6]+"<br><button class='btn2' id='nx'>"+(i==Q.length-1?"Ver resultado":"Próxima")+"</button>";
+document.getElementById("nx").onclick=function(){i++;show()}}
+show();
+</script>
+</body>
+</html>
